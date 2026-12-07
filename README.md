@@ -10,7 +10,7 @@ The LyricProvider for [Mornye](https://github.com/mornyeapp/Mornye/) used by [Ly
 # Preview
 
 <p align="center">
-  <img src="resources/Preview.gif" alt="Preview" width="540"/>
+  <img src="/Preview.gif" alt="Preview" width="540"/>
 </p>
 
 
